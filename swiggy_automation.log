@@ -1,0 +1,320 @@
+2025-09-10 08:02:19,624 - INFO - Chrome WebDriver initialized successfully
+2025-09-10 08:02:19,627 - INFO - Starting: Opening Swiggy
+2025-09-10 08:02:29,564 - INFO - Opened Swiggy homepage
+2025-09-10 08:02:32,565 - INFO - Completed: Opening Swiggy
+2025-09-10 08:02:32,566 - INFO - Starting: Handling login
+2025-09-10 08:02:33,342 - INFO - Successfully clicked login button
+2025-09-10 08:02:36,526 - INFO - Entered phone number: 7862901869
+2025-09-10 08:02:49,023 - INFO - Successfully clicked login after phone
+2025-09-10 08:02:52,034 - INFO - === DEBUG: Current state before OTP ===
+2025-09-10 08:02:52,054 - INFO - Current URL: https://www.swiggy.com/
+2025-09-10 08:02:52,065 - INFO - Page Title: Order Food & Groceries. Discover the best restaurants. Swiggy it!
+2025-09-10 08:02:52,133 - WARNING - Error checking OTP input: Message: invalid selector: Unable to locate an element with the xpath expression //input[@placeholder*='OTP' or @placeholder*='otp'] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//input[@placeholder*='OTP' or @placeholder*='otp']' is not a valid XPath expression.
+  (Session info: chrome=139.0.7258.155); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7d0bf3d85+79397]
+	GetHandleVerifier [0x0x7ff7d0bf3de0+79488]
+	(No symbol) [0x0x7ff7d099c0fa]
+	(No symbol) [0x0x7ff7d09a3a99]
+	(No symbol) [0x0x7ff7d09a6b3c]
+	(No symbol) [0x0x7ff7d09a6c0f]
+	(No symbol) [0x0x7ff7d09f2887]
+	(No symbol) [0x0x7ff7d09f328c]
+	(No symbol) [0x0x7ff7d0a46567]
+	(No symbol) [0x0x7ff7d0a1b1df]
+	(No symbol) [0x0x7ff7d0a43344]
+	(No symbol) [0x0x7ff7d0a1af73]
+	(No symbol) [0x0x7ff7d09e41b1]
+	(No symbol) [0x0x7ff7d09e4f43]
+	GetHandleVerifier [0x0x7ff7d0ebe1ed+3005069]
+	GetHandleVerifier [0x0x7ff7d0eb831d+2980797]
+	GetHandleVerifier [0x0x7ff7d0ed7e0d+3110573]
+	GetHandleVerifier [0x0x7ff7d0c0d6de+184190]
+	GetHandleVerifier [0x0x7ff7d0c1516f+215567]
+	GetHandleVerifier [0x0x7ff7d0bfc974+115220]
+	GetHandleVerifier [0x0x7ff7d0bfcb29+115657]
+	GetHandleVerifier [0x0x7ff7d0be3268+11016]
+	BaseThreadInitThunk [0x0x7ffb36b9259d+29]
+	RtlUserThreadStart [0x0x7ffb38f4af78+40]
+
+2025-09-10 08:02:52,191 - INFO - Found 1 Login form element(s)
+2025-09-10 08:02:52,213 - INFO -   Login form 1: visible, enabled=True
+2025-09-10 08:02:52,236 - INFO - Found 3 Error message element(s)
+2025-09-10 08:02:52,249 - INFO -   Error message 1: hidden
+2025-09-10 08:02:52,261 - INFO -   Error message 2: hidden
+2025-09-10 08:02:52,272 - INFO -   Error message 3: hidden
+2025-09-10 08:02:52,296 - INFO - Login detected - OTP was successful
+2025-09-10 08:02:57,297 - INFO - Login process completed successfully
+2025-09-10 08:02:57,297 - INFO - Completed: Handling login
+2025-09-10 08:02:57,297 - INFO - Starting: Waiting for location handling
+2025-09-10 08:03:57,300 - INFO - Location handling wait completed
+2025-09-10 08:03:57,300 - INFO - Completed: Waiting for location handling
+2025-09-10 08:03:57,300 - INFO - Starting: Navigating to search page
+2025-09-10 08:03:58,310 - INFO - Navigated to search page: https://www.swiggy.com/search
+2025-09-10 08:04:03,312 - INFO - Completed: Navigating to search page
+2025-09-10 08:04:03,313 - INFO - Starting: Searching restaurant
+2025-09-10 08:04:03,605 - INFO - Entered search term: Chandrika Grand
+2025-09-10 08:04:05,698 - INFO - Searched for restaurant: Chandrika Grand
+2025-09-10 08:04:10,700 - INFO - Completed: Searching restaurant
+2025-09-10 08:04:10,700 - INFO - Starting: Selecting restaurant
+2025-09-10 08:11:04,249 - INFO - Chrome WebDriver initialized successfully
+2025-09-10 08:11:04,252 - INFO - Starting: Opening Swiggy
+2025-09-10 08:11:04,697 - INFO - Opened Swiggy homepage
+2025-09-10 08:11:07,698 - INFO - Completed: Opening Swiggy
+2025-09-10 08:11:07,699 - INFO - Starting: Handling login
+2025-09-10 08:11:19,627 - WARNING - Click method 'click' failed: Message: element click intercepted: Element is not clickable at point (1099, 40)
+  (Session info: chrome=139.0.7258.155)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6172b3d85+79397]
+	GetHandleVerifier [0x0x7ff6172b3de0+79488]
+	(No symbol) [0x0x7ff61705c0fa]
+	(No symbol) [0x0x7ff6170bafd9]
+	(No symbol) [0x0x7ff6170b8972]
+	(No symbol) [0x0x7ff6170b59c1]
+	(No symbol) [0x0x7ff6170b48b1]
+	(No symbol) [0x0x7ff6170a60e8]
+	(No symbol) [0x0x7ff6170db19a]
+	(No symbol) [0x0x7ff6170a5996]
+	(No symbol) [0x0x7ff6170db3b0]
+	(No symbol) [0x0x7ff617103344]
+	(No symbol) [0x0x7ff6170daf73]
+	(No symbol) [0x0x7ff6170a41b1]
+	(No symbol) [0x0x7ff6170a4f43]
+	GetHandleVerifier [0x0x7ff61757e1ed+3005069]
+	GetHandleVerifier [0x0x7ff61757831d+2980797]
+	GetHandleVerifier [0x0x7ff617597e0d+3110573]
+	GetHandleVerifier [0x0x7ff6172cd6de+184190]
+	GetHandleVerifier [0x0x7ff6172d516f+215567]
+	GetHandleVerifier [0x0x7ff6172bc974+115220]
+	GetHandleVerifier [0x0x7ff6172bcb29+115657]
+	GetHandleVerifier [0x0x7ff6172a3268+11016]
+	BaseThreadInitThunk [0x0x7ffb36b9259d+29]
+	RtlUserThreadStart [0x0x7ffb38f4af78+40]
+
+2025-09-10 08:11:19,714 - INFO - Successfully clicked login button
+2025-09-10 08:11:22,976 - INFO - Entered phone number: 7862901869
+2025-09-10 08:11:35,478 - INFO - Successfully clicked login after phone
+2025-09-10 08:11:38,479 - INFO - === DEBUG: Current state before OTP ===
+2025-09-10 08:11:38,491 - INFO - Current URL: https://www.swiggy.com/restaurants
+2025-09-10 08:11:38,501 - INFO - Page Title: Order Food & Groceries. Discover the best restaurants. Swiggy it!
+2025-09-10 08:11:38,564 - WARNING - Error checking OTP input: Message: invalid selector: Unable to locate an element with the xpath expression //input[@placeholder*='OTP' or @placeholder*='otp'] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//input[@placeholder*='OTP' or @placeholder*='otp']' is not a valid XPath expression.
+  (Session info: chrome=139.0.7258.155); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6172b3d85+79397]
+	GetHandleVerifier [0x0x7ff6172b3de0+79488]
+	(No symbol) [0x0x7ff61705c0fa]
+	(No symbol) [0x0x7ff617063a99]
+	(No symbol) [0x0x7ff617066b3c]
+	(No symbol) [0x0x7ff617066c0f]
+	(No symbol) [0x0x7ff6170b2887]
+	(No symbol) [0x0x7ff6170b328c]
+	(No symbol) [0x0x7ff617106567]
+	(No symbol) [0x0x7ff6170db1df]
+	(No symbol) [0x0x7ff617103344]
+	(No symbol) [0x0x7ff6170daf73]
+	(No symbol) [0x0x7ff6170a41b1]
+	(No symbol) [0x0x7ff6170a4f43]
+	GetHandleVerifier [0x0x7ff61757e1ed+3005069]
+	GetHandleVerifier [0x0x7ff61757831d+2980797]
+	GetHandleVerifier [0x0x7ff617597e0d+3110573]
+	GetHandleVerifier [0x0x7ff6172cd6de+184190]
+	GetHandleVerifier [0x0x7ff6172d516f+215567]
+	GetHandleVerifier [0x0x7ff6172bc974+115220]
+	GetHandleVerifier [0x0x7ff6172bcb29+115657]
+	GetHandleVerifier [0x0x7ff6172a3268+11016]
+	BaseThreadInitThunk [0x0x7ffb36b9259d+29]
+	RtlUserThreadStart [0x0x7ffb38f4af78+40]
+
+2025-09-10 08:11:38,621 - INFO - Found 1 Login form element(s)
+2025-09-10 08:11:38,643 - INFO -   Login form 1: visible, enabled=True
+2025-09-10 08:11:38,671 - INFO - Found 3 Error message element(s)
+2025-09-10 08:11:38,689 - INFO -   Error message 1: hidden
+2025-09-10 08:11:38,702 - INFO -   Error message 2: hidden
+2025-09-10 08:11:38,716 - INFO -   Error message 3: hidden
+2025-09-10 08:11:38,736 - INFO - Login detected - OTP was successful
+2025-09-10 08:11:43,737 - INFO - Login process completed successfully
+2025-09-10 08:11:43,738 - INFO - Completed: Handling login
+2025-09-10 08:11:43,738 - INFO - Starting: Waiting for location handling
+2025-09-10 08:12:43,739 - INFO - Location handling wait completed
+2025-09-10 08:12:43,740 - INFO - Completed: Waiting for location handling
+2025-09-10 08:12:43,740 - INFO - Starting: Navigating to search page
+2025-09-10 08:12:44,923 - INFO - Navigated to search page: https://www.swiggy.com/search
+2025-09-10 08:12:49,924 - INFO - Completed: Navigating to search page
+2025-09-10 08:12:49,924 - INFO - Starting: Searching restaurant
+2025-09-10 08:12:50,206 - INFO - Entered search term: Chandrika Grand
+2025-09-10 08:12:52,342 - INFO - Searched for restaurant: Chandrika Grand
+2025-09-10 08:12:57,343 - INFO - Completed: Searching restaurant
+2025-09-10 08:12:57,344 - INFO - Starting: Selecting restaurant
+2025-09-10 08:14:14,659 - ERROR - Failed to find and click restaurant: Chandrika Grand
+2025-09-10 08:14:14,660 - ERROR - Could not find restaurant: Chandrika Grand
+2025-09-10 08:14:14,660 - ERROR - Failed: Selecting restaurant
+2025-09-10 08:14:31,364 - INFO - Closing browser...
+2025-09-10 08:15:02,675 - INFO - Chrome WebDriver initialized successfully
+2025-09-10 08:15:02,676 - INFO - Starting: Opening Swiggy
+2025-09-10 08:15:06,846 - INFO - Opened Swiggy homepage
+2025-09-10 08:15:09,847 - INFO - Completed: Opening Swiggy
+2025-09-10 08:15:09,855 - INFO - Starting: Handling login
+2025-09-10 08:15:20,418 - INFO - Successfully clicked login button
+2025-09-10 08:15:23,645 - INFO - Entered phone number: 7862901869
+2025-09-10 08:15:36,100 - WARNING - Click method 'click' failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.155); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6172b3d85+79397]
+	GetHandleVerifier [0x0x7ff6172b3de0+79488]
+	(No symbol) [0x0x7ff61705c0fa]
+	(No symbol) [0x0x7ff617063a99]
+	(No symbol) [0x0x7ff617066b3c]
+	(No symbol) [0x0x7ff617066c0f]
+	(No symbol) [0x0x7ff6170b8049]
+	(No symbol) [0x0x7ff6170b59c1]
+	(No symbol) [0x0x7ff6170b48b1]
+	(No symbol) [0x0x7ff6170a60e8]
+	(No symbol) [0x0x7ff6170db19a]
+	(No symbol) [0x0x7ff6170a5996]
+	(No symbol) [0x0x7ff6170db3b0]
+	(No symbol) [0x0x7ff617103344]
+	(No symbol) [0x0x7ff6170daf73]
+	(No symbol) [0x0x7ff6170a41b1]
+	(No symbol) [0x0x7ff6170a4f43]
+	GetHandleVerifier [0x0x7ff61757e1ed+3005069]
+	GetHandleVerifier [0x0x7ff61757831d+2980797]
+	GetHandleVerifier [0x0x7ff617597e0d+3110573]
+	GetHandleVerifier [0x0x7ff6172cd6de+184190]
+	GetHandleVerifier [0x0x7ff6172d516f+215567]
+	GetHandleVerifier [0x0x7ff6172bc974+115220]
+	GetHandleVerifier [0x0x7ff6172bcb29+115657]
+	GetHandleVerifier [0x0x7ff6172a3268+11016]
+	BaseThreadInitThunk [0x0x7ffb36b9259d+29]
+	RtlUserThreadStart [0x0x7ffb38f4af78+40]
+
+2025-09-10 08:15:36,114 - WARNING - Click method 'js' failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.155); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6172b3d85+79397]
+	GetHandleVerifier [0x0x7ff6172b3de0+79488]
+	(No symbol) [0x0x7ff61705c0fa]
+	(No symbol) [0x0x7ff617063a99]
+	(No symbol) [0x0x7ff617066e81]
+	(No symbol) [0x0x7ff61710467b]
+	(No symbol) [0x0x7ff6170db19a]
+	(No symbol) [0x0x7ff617103344]
+	(No symbol) [0x0x7ff6170daf73]
+	(No symbol) [0x0x7ff6170a41b1]
+	(No symbol) [0x0x7ff6170a4f43]
+	GetHandleVerifier [0x0x7ff61757e1ed+3005069]
+	GetHandleVerifier [0x0x7ff61757831d+2980797]
+	GetHandleVerifier [0x0x7ff617597e0d+3110573]
+	GetHandleVerifier [0x0x7ff6172cd6de+184190]
+	GetHandleVerifier [0x0x7ff6172d516f+215567]
+	GetHandleVerifier [0x0x7ff6172bc974+115220]
+	GetHandleVerifier [0x0x7ff6172bcb29+115657]
+	GetHandleVerifier [0x0x7ff6172a3268+11016]
+	BaseThreadInitThunk [0x0x7ffb36b9259d+29]
+	RtlUserThreadStart [0x0x7ffb38f4af78+40]
+
+2025-09-10 08:15:36,143 - WARNING - Click method 'action' failed: Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=139.0.7258.155); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6172b3d85+79397]
+	GetHandleVerifier [0x0x7ff6172b3de0+79488]
+	(No symbol) [0x0x7ff61705c0fa]
+	(No symbol) [0x0x7ff617063a99]
+	(No symbol) [0x0x7ff617066b3c]
+	(No symbol) [0x0x7ff617066c0f]
+	(No symbol) [0x0x7ff6170ba394]
+	(No symbol) [0x0x7ff6170b95cb]
+	(No symbol) [0x0x7ff61710e8e9]
+	(No symbol) [0x0x7ff6170db19a]
+	(No symbol) [0x0x7ff617103344]
+	(No symbol) [0x0x7ff6170daf73]
+	(No symbol) [0x0x7ff6170a41b1]
+	(No symbol) [0x0x7ff6170a4f43]
+	GetHandleVerifier [0x0x7ff61757e1ed+3005069]
+	GetHandleVerifier [0x0x7ff61757831d+2980797]
+	GetHandleVerifier [0x0x7ff617597e0d+3110573]
+	GetHandleVerifier [0x0x7ff6172cd6de+184190]
+	GetHandleVerifier [0x0x7ff6172d516f+215567]
+	GetHandleVerifier [0x0x7ff6172bc974+115220]
+	GetHandleVerifier [0x0x7ff6172bcb29+115657]
+	GetHandleVerifier [0x0x7ff6172a3268+11016]
+	BaseThreadInitThunk [0x0x7ffb36b9259d+29]
+	RtlUserThreadStart [0x0x7ffb38f4af78+40]
+
+2025-09-10 08:15:56,727 - ERROR - Failed to find and click login after phone
+2025-09-10 08:15:56,728 - ERROR - Could not find login/continue button after phone entry
+2025-09-10 08:15:56,728 - ERROR - Failed: Handling login
+2025-09-10 08:16:57,652 - INFO - Closing browser...
+2025-09-10 08:17:05,400 - INFO - Chrome WebDriver initialized successfully
+2025-09-10 08:17:05,401 - INFO - Starting: Opening Swiggy
+2025-09-10 08:17:09,797 - INFO - Opened Swiggy homepage
+2025-09-10 08:17:12,798 - INFO - Completed: Opening Swiggy
+2025-09-10 08:17:12,798 - INFO - Starting: Handling login
+2025-09-10 08:17:12,973 - INFO - Successfully clicked login button
+2025-09-10 08:17:16,119 - INFO - Entered phone number: 7862901869
+2025-09-10 08:17:28,549 - INFO - Successfully clicked login after phone
+2025-09-10 08:17:31,551 - INFO - === DEBUG: Current state before OTP ===
+2025-09-10 08:17:31,560 - INFO - Current URL: https://www.swiggy.com/
+2025-09-10 08:17:31,569 - INFO - Page Title: Order Food & Groceries. Discover the best restaurants. Swiggy it!
+2025-09-10 08:17:31,622 - WARNING - Error checking OTP input: Message: invalid selector: Unable to locate an element with the xpath expression //input[@placeholder*='OTP' or @placeholder*='otp'] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//input[@placeholder*='OTP' or @placeholder*='otp']' is not a valid XPath expression.
+  (Session info: chrome=139.0.7258.155); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6172b3d85+79397]
+	GetHandleVerifier [0x0x7ff6172b3de0+79488]
+	(No symbol) [0x0x7ff61705c0fa]
+	(No symbol) [0x0x7ff617063a99]
+	(No symbol) [0x0x7ff617066b3c]
+	(No symbol) [0x0x7ff617066c0f]
+	(No symbol) [0x0x7ff6170b2887]
+	(No symbol) [0x0x7ff6170b328c]
+	(No symbol) [0x0x7ff617106567]
+	(No symbol) [0x0x7ff6170db1df]
+	(No symbol) [0x0x7ff617103344]
+	(No symbol) [0x0x7ff6170daf73]
+	(No symbol) [0x0x7ff6170a41b1]
+	(No symbol) [0x0x7ff6170a4f43]
+	GetHandleVerifier [0x0x7ff61757e1ed+3005069]
+	GetHandleVerifier [0x0x7ff61757831d+2980797]
+	GetHandleVerifier [0x0x7ff617597e0d+3110573]
+	GetHandleVerifier [0x0x7ff6172cd6de+184190]
+	GetHandleVerifier [0x0x7ff6172d516f+215567]
+	GetHandleVerifier [0x0x7ff6172bc974+115220]
+	GetHandleVerifier [0x0x7ff6172bcb29+115657]
+	GetHandleVerifier [0x0x7ff6172a3268+11016]
+	BaseThreadInitThunk [0x0x7ffb36b9259d+29]
+	RtlUserThreadStart [0x0x7ffb38f4af78+40]
+
+2025-09-10 08:17:31,674 - INFO - Found 1 Login form element(s)
+2025-09-10 08:17:31,699 - INFO -   Login form 1: visible, enabled=True
+2025-09-10 08:17:31,720 - INFO - Found 3 Error message element(s)
+2025-09-10 08:17:31,730 - INFO -   Error message 1: hidden
+2025-09-10 08:17:31,742 - INFO -   Error message 2: hidden
+2025-09-10 08:17:31,755 - INFO -   Error message 3: hidden
+2025-09-10 08:17:31,771 - INFO - Login detected - OTP was successful
+2025-09-10 08:17:36,773 - INFO - Login process completed successfully
+2025-09-10 08:17:36,774 - INFO - Completed: Handling login
+2025-09-10 08:17:36,774 - INFO - Starting: Waiting for location handling
+2025-09-10 08:18:36,775 - INFO - Location handling wait completed
+2025-09-10 08:18:36,775 - INFO - Completed: Waiting for location handling
+2025-09-10 08:18:36,776 - INFO - Starting: Navigating to search page
+2025-09-10 08:18:37,947 - INFO - Navigated to search page: https://www.swiggy.com/search
+2025-09-10 08:18:42,949 - INFO - Completed: Navigating to search page
+2025-09-10 08:18:42,949 - INFO - Starting: Searching restaurant
+2025-09-10 08:18:43,242 - INFO - Entered search term: Chandrika Grand
+2025-09-10 08:18:45,368 - INFO - Searched for restaurant: Chandrika Grand
+2025-09-10 08:18:50,369 - INFO - Completed: Searching restaurant
+2025-09-10 08:18:50,370 - INFO - Starting: Selecting restaurant
+2025-09-10 08:19:02,455 - INFO - Automation interrupted by user
+2025-09-10 08:28:30,955 - INFO - Chrome WebDriver initialized successfully
+2025-09-10 08:28:30,957 - INFO - Starting: Opening Swiggy
+2025-09-10 08:28:34,173 - INFO - Opened Swiggy homepage
+2025-09-10 08:28:37,174 - INFO - Completed: Opening Swiggy
+2025-09-10 08:28:37,174 - INFO - Starting: Handling login
+2025-09-10 08:28:37,387 - INFO - Successfully clicked login button
+2025-09-10 08:28:40,562 - INFO - Entered phone number: 7862901869
+2025-09-10 08:29:23,371 - ERROR - Failed to find and click login after phone
+2025-09-10 08:29:23,371 - ERROR - Could not find login/continue button after phone entry
+2025-09-10 08:29:23,372 - ERROR - Failed: Handling login
+2025-09-10 08:29:51,356 - INFO - Closing browser...
